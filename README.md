@@ -1,43 +1,27 @@
-# Hi, I'm Tom Parrott 👋
+# Tom Parrott
 
-<img src="https://avatars.githubusercontent.com/tomnparrott" width="120" alt="Tom Parrott profile picture" align="right" style="border-radius:50%;margin-left:20px;" />
+I’m an MSc Advanced Artificial Intelligence student at Newcastle University with a BSc in Computer Science (Machine Learning and AI) from the University of London. I’m interested in applying machine learning and data science to football.
 
-**Ambitious, driven and curious.**  
-Computer Science student at the University of London, specializing in **Artificial Intelligence** and **Machine Learning**. I love learning, building, and creating new things—and I'm always searching for opportunities to enrich my skills and experience.
+## Selected projects
 
----
+### Premier League playing styles
 
-## 🚀 Top Skills
+Compared team possession in the 2017/18 and 2023/24 Premier League seasons using FBref data. I used pandas and Matplotlib in Jupyter to see how Manchester City compared with the rest of the league. I also built a football stats app with Express and MySQL to explore expected goals and home advantage.
 
-- **Languages:** Python, JavaScript, C++
-- **AI/ML Frameworks:** TensorFlow, PyTorch, NLTK, SciPy, spaCy
-- **Web:** Node.js, Express.js, Django
+### Mammography classification
 
----
+Trained a ResNet-18 classifier on CBIS-DDSM and evaluated it using patient-level splits. I built a Streamlit dashboard to review predictions, inspect errors and explore how the decision threshold affects sensitivity and specificity. [Project repository](https://github.com/tomnparrott/CM3070-Final-Project-Deep-Learning-in-Breast-Cancer-Detection)
 
-## 🌱 Currently Working On
+### Machine learning coursework
 
-- [TutorBloom](https://github.com/tomnparrott/tutorbloom) – an educational platform.
+Implemented k-nearest neighbours from scratch and compared it with a decision tree on the UCI Wine dataset. I also trained and evaluated a Keras sentiment classifier on IMDb movie reviews.
 
----
+### Time-series analysis in C++
 
-## 📚 Education
+Built an object-oriented command-line application for reading historical data and computing candlestick summaries. I implemented linear regression from scratch to forecast values from the time series.
 
-- **University of London**  
-  _BSc in Computer Science, Specialism in AI & ML_
+## TutorBloom
 
----
+I’m building TutorBloom, an online tutoring platform, with React, Django and PostgreSQL.
 
-## 🌐 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tom%20Parrott-blue?logo=linkedin&style=flat-square)](https://www.linkedin.com/in/tomparrott/)
-
----
-
-## 💡 Fun Fact
-
-I enjoy collaborating on open-source projects, exploring new technologies, and connecting with fellow developers. If you have an idea, project, or opportunity—let’s chat!
-
----
-
-> _"Always looking for opportunities for enrichment."_
+[LinkedIn](https://www.linkedin.com/in/tomparrott/)
